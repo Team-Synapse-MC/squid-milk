@@ -14,3 +14,13 @@ Features:
 - Squid Bomb
 
 <img width="1920" height="995" alt="2026-10-18_17 00 39_2" src="https://github.com/user-attachments/assets/4d6dc19f-1edd-4a13-b4f3-e8438f0801be" />
+
+---
+
+## Download and Run
+Squid Milk uses the [Forge](https://files.minecraftforge.net/net/minecraftforge/forge/index_1.20.1.html) mod loader with Minecraft version **1.20.1**.
+
+Download the mod from Curseforge/Modrinth or the latest [GitHub Release](https://github.com/Team-Synapse-MC/squid-milk/releases).
+Because it's on both modding platforms, you can use either the [Curseforge Launcher](https://www.curseforge.com/download/app) or the [Modrinth App](https://modrinth.com/app) to easily install and run it.
+
+Squid Milk has no other dependencies :)
